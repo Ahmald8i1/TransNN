@@ -21,13 +21,15 @@ def check():
 		potentials[a] -= decay_rate
 
 def make_neurons(neurons):
-	global thresholds, synapses, potentials
-	for a in range(neurons):
-		thresholds.append(10)
-		potentials.append(0)
-	for a in range(len(synapses)):
-		synapses[a].append(0.01)
-	for a in range(neurons):
-		for b in range(len(synapses) + 
+ global thresholds, synapses, potentials
+ for a in range(neurons):
+  thresholds.append(10)
+  potentials.append(0)
+ for a in range(len(synapses)):
+  synapses[a].append(0.01)
+ for a in range(neurons):
+  for b in range(len(synapses) + neurons):
+   synapses[b].append(0.01)
 
 while True:
+ 
